@@ -173,16 +173,23 @@ main a {
   position: relative;
   height: 420px;
   overflow: hidden;
-  background: var(--bordeaux-fonce);
+  background: var(--bordeaux-fonce) url('assets/images/ile-a-la-mer.jpg') center / cover no-repeat;
 }
 
 .hero-slide {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   background-size: cover;
   background-position: center;
   opacity: 0;
   animation: hero-fade 24s infinite;
+}
+
+.hero-slide:first-child {
+  opacity: 1;
 }
 
 .hero-slide:nth-child(2) {
@@ -200,7 +207,10 @@ main a {
 .hero::after {
   content: "";
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   z-index: 1;
   background: rgba(30, 15, 20, 0.45);
 }
