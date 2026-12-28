@@ -278,6 +278,28 @@ main a {
   }
 }
 
+.team {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.team-member {
+  background: #ffffff;
+  border: 1px solid #e7ddd0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.team-member h2 {
+  margin-top: 0;
+}
+
+.team-member p:last-child {
+  margin-bottom: 0;
+}
+
 footer {
   text-align: center;
   padding: 1.5rem 1rem;
