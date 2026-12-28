@@ -1,9 +1,9 @@
 :root {
-  --bordeaux: #5e2b3f;
-  --bordeaux-fonce: #472030;
-  --or: #c9a24b;
-  --creme: #faf6ef;
-  --texte: #33272b;
+  --bordeaux: #ff6f00;
+  --bordeaux-fonce: #e65100;
+  --or: #f57f17;
+  --creme: #fffde7;
+  --texte: #3e2723;
 }
 
 * {
