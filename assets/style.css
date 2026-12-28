@@ -84,16 +84,23 @@ h1 {
 
 .shows {
   display: grid;
-  gap: 1.25rem;
+  gap: 1.5rem;
   margin-top: 1.5rem;
 }
 
 .show {
   background: #ffffff;
   border: 1px solid #e7ddd0;
-  border-left: 4px solid var(--or);
-  border-radius: 4px;
-  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.show:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
 
 .show h2 {
@@ -112,7 +119,7 @@ h1 {
   height: auto;
   max-height: 420px;
   object-fit: cover;
-  border-radius: 4px;
+  border-radius: 8px;
   margin: 0.5rem 0 1rem;
 }
 
