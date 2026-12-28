@@ -280,24 +280,35 @@ main a {
 
 .team {
   display: grid;
-  gap: 1.5rem;
-  margin-top: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 2rem 1.5rem;
+  margin-top: 2rem;
 }
 
 .team-member {
+  text-align: center;
+}
+
+.team-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 5;
+  border: 2px solid var(--bordeaux);
+  border-radius: 8px;
   background: #ffffff;
-  border: 1px solid #e7ddd0;
-  border-radius: 12px;
-  padding: 1.5rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  color: #8a7a75;
+  font-size: 0.9rem;
 }
 
 .team-member h2 {
-  margin-top: 0;
+  margin: 0.75rem 0 0;
+  font-size: 1.2rem;
 }
 
-.team-member p:last-child {
-  margin-bottom: 0;
+.team-job {
+  margin: 0.25rem 0 0;
+  color: #6b5a60;
 }
 
 footer {
