@@ -169,6 +169,98 @@ main a {
   margin-bottom: 0.4rem;
 }
 
+.hero {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  background: var(--bordeaux-fonce);
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  animation: hero-fade 24s infinite;
+}
+
+.hero-slide:nth-child(2) {
+  animation-delay: 6s;
+}
+
+.hero-slide:nth-child(3) {
+  animation-delay: 12s;
+}
+
+.hero-slide:nth-child(4) {
+  animation-delay: 18s;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(30, 15, 20, 0.45);
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero-overlay h1 {
+  color: var(--creme);
+  margin: 0 0 0.5rem;
+}
+
+.hero-overlay .tagline {
+  color: var(--or);
+  margin: 0;
+}
+
+@keyframes hero-fade {
+  0% {
+    opacity: 0;
+  }
+  4% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  29% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    height: 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide {
+    animation: none;
+  }
+
+  .hero-slide:first-child {
+    opacity: 1;
+  }
+}
+
 footer {
   text-align: center;
   padding: 1.5rem 1rem;
