@@ -111,15 +111,6 @@ h1 {
   color: #6b5a60;
 }
 
-.contacts {
-  list-style: none;
-  padding: 0;
-}
-
-.contacts li {
-  margin-bottom: 0.5rem;
-}
-
 footer {
   text-align: center;
   padding: 1.5rem 1rem;
